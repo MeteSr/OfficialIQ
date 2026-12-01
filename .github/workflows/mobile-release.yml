@@ -130,7 +130,7 @@ jobs:
 
       # Kept for 30 days. Play only accepts API uploads once the app has had
       # one bundle uploaded by hand, so the first one comes from here.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: env.HAS_SECRETS == 'true'
         with:
           name: officialiq-android-${{ inputs.version_name }}-${{ env.BUILD_NUMBER }}
